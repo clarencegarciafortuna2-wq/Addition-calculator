@@ -1,0 +1,68 @@
+<HTML>
+<HEAD>
+<TITLE>My First Calculator Website!!!</TITLE>
+</HEAD>
+<BODY BGCOLOR="#00FFFF" TEXT="#FF0000">
+
+<center>
+<h1><font face="Comic Sans MS" color="#FF00FF">Welcome to my Calculator!!!</font></h1>
+<br><br>
+
+<table border="5" bgcolor="#FFFF00" cellpadding="10">
+<tr>
+<td>
+
+<font face="Arial" size="4">
+<b>First Number:</b> <input type="text" id="first" style="background-color: #00FF00; color: red; font-size: 16px;">
+<br><br>
+<b>Second Number:</b> <input type="text" id="second" style="background-color: #00FF00; color: red; font-size: 16px;">
+<br><br>
+<center>
+<button onclick="calculate()" style="font-size: 20px; background-color: pink; color: blue; width: 150px; height: 50px;"><b>ADD THEM!!!</b></button>
+</center>
+<br>
+<center>
+<font size="6" color="#0000FF">
+Result: <span id="result" style="background-color: white; padding: 5px; border: 2px solid black;">???</span>
+</font>
+</center>
+</font>
+
+</td>
+</tr>
+</table>
+
+<br><br>
+<marquee behavior="alternate" bgcolor="#FF69B4" width="80%">
+<font face="Comic Sans MS" color="white" size="5">Thanks for visiting my website!!! Made with HTML!!!</font>
+</marquee>
+
+<br><br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/120px-HTML5_logo_and_wordmark.svg.png" width="100">
+<br>
+<font size="2">Powered by HTML</font>
+
+</center>
+
+<script language="JavaScript">
+function calculate() {
+    var first = document.getElementById("first").value;
+    var second = document.getElementById("second").value;
+    
+    // Check if empty
+    if(first == "" || second == "") {
+        alert("Please enter both numbers!!!");
+        return;
+    }
+    
+    var sum = parseInt(first) + parseInt(second);
+    
+    document.getElementById("result").innerHTML = sum;
+    
+    // Fun alert
+    alert("The answer is " + sum + "!!!");
+}
+</script>
+
+</BODY>
+</HTML>
